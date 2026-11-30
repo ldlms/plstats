@@ -1142,62 +1142,62 @@
 {
 "id": "5795528",
 "round": "12",
-"utc": "2026-11-29T12:00:00.000Z",
+"utc": "2026-11-29T12:00:00Z",
 "home": "Everton",
 "away": "Liverpool",
-"finished": false,
+"finished": true,
 "cancelled": false,
-"score": null
+"score": "1 - 1"
 },
 {
 "id": "5795526",
 "round": "12",
-"utc": "2026-11-29T14:05:00.000Z",
+"utc": "2026-11-29T14:05:00Z",
 "home": "Brighton & Hove Albion",
 "away": "Newcastle United",
-"finished": false,
+"finished": true,
 "cancelled": false,
-"score": null
+"score": "0 - 1"
 },
 {
 "id": "5795527",
 "round": "12",
-"utc": "2026-11-29T14:05:00.000Z",
+"utc": "2026-11-29T14:05:00Z",
 "home": "Crystal Palace",
 "away": "Hull City",
-"finished": false,
+"finished": true,
 "cancelled": false,
-"score": null
+"score": "2 - 3"
 },
 {
 "id": "5795529",
 "round": "12",
-"utc": "2026-11-29T14:05:00.000Z",
+"utc": "2026-11-29T14:05:00Z",
 "home": "Fulham",
 "away": "AFC Bournemouth",
-"finished": false,
+"finished": true,
 "cancelled": false,
-"score": null
+"score": "1 - 2"
 },
 {
 "id": "5795534",
 "round": "12",
-"utc": "2026-11-29T14:05:00.000Z",
+"utc": "2026-11-29T14:05:00Z",
 "home": "Sunderland",
 "away": "Tottenham Hotspur",
-"finished": false,
+"finished": true,
 "cancelled": false,
-"score": null
+"score": "0 - 2"
 },
 {
 "id": "5795525",
 "round": "12",
-"utc": "2026-11-29T16:30:00.000Z",
+"utc": "2026-11-29T16:30:00Z",
 "home": "Arsenal",
 "away": "Manchester City",
-"finished": false,
+"finished": true,
 "cancelled": false,
-"score": null
+"score": "2 - 2"
 },
 {
 "id": "5795539",

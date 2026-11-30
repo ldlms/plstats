@@ -1,35 +1,65 @@
 {
-  "run_at": "2026-11-29T06:00:04.218589+00:00",
+  "run_at": "2026-11-30T06:00:03.200302+00:00",
   "matches": [
     {
-      "id": "5795531",
+      "id": "5795528",
       "round": "12",
-      "kickoff_utc": "2026-11-28T15:00:00Z",
-      "home": "Leeds United",
-      "away": "Coventry City",
-      "score": "3 - 0",
-      "file": "data/matches/2026-27/2026-11-28_leeds-united-coventry-city_5795531.json",
-      "heatmap": "data/matches/2026-27/2026-11-28_leeds-united-coventry-city_5795531_heatmap.json"
+      "kickoff_utc": "2026-11-29T12:00:00Z",
+      "home": "Everton",
+      "away": "Liverpool",
+      "score": "1 - 1",
+      "file": "data/matches/2026-27/2026-11-29_everton-liverpool_5795528.json",
+      "heatmap": "data/matches/2026-27/2026-11-29_everton-liverpool_5795528_heatmap.json"
     },
     {
-      "id": "5795532",
+      "id": "5795526",
       "round": "12",
-      "kickoff_utc": "2026-11-28T15:00:00Z",
-      "home": "Manchester United",
-      "away": "Brentford",
-      "score": "0 - 4",
-      "file": "data/matches/2026-27/2026-11-28_manchester-united-brentford_5795532.json",
-      "heatmap": "data/matches/2026-27/2026-11-28_manchester-united-brentford_5795532_heatmap.json"
+      "kickoff_utc": "2026-11-29T14:05:00Z",
+      "home": "Brighton & Hove Albion",
+      "away": "Newcastle United",
+      "score": "0 - 1",
+      "file": "data/matches/2026-27/2026-11-29_brighton-hove-albion-newcastle-united_5795526.json",
+      "heatmap": "data/matches/2026-27/2026-11-29_brighton-hove-albion-newcastle-united_5795526_heatmap.json"
     },
     {
-      "id": "5795530",
+      "id": "5795527",
       "round": "12",
-      "kickoff_utc": "2026-11-28T17:30:00Z",
-      "home": "Ipswich Town",
-      "away": "Aston Villa",
+      "kickoff_utc": "2026-11-29T14:05:00Z",
+      "home": "Crystal Palace",
+      "away": "Hull City",
+      "score": "2 - 3",
+      "file": "data/matches/2026-27/2026-11-29_crystal-palace-hull-city_5795527.json",
+      "heatmap": "data/matches/2026-27/2026-11-29_crystal-palace-hull-city_5795527_heatmap.json"
+    },
+    {
+      "id": "5795529",
+      "round": "12",
+      "kickoff_utc": "2026-11-29T14:05:00Z",
+      "home": "Fulham",
+      "away": "AFC Bournemouth",
+      "score": "1 - 2",
+      "file": "data/matches/2026-27/2026-11-29_fulham-afc-bournemouth_5795529.json",
+      "heatmap": "data/matches/2026-27/2026-11-29_fulham-afc-bournemouth_5795529_heatmap.json"
+    },
+    {
+      "id": "5795534",
+      "round": "12",
+      "kickoff_utc": "2026-11-29T14:05:00Z",
+      "home": "Sunderland",
+      "away": "Tottenham Hotspur",
+      "score": "0 - 2",
+      "file": "data/matches/2026-27/2026-11-29_sunderland-tottenham-hotspur_5795534.json",
+      "heatmap": "data/matches/2026-27/2026-11-29_sunderland-tottenham-hotspur_5795534_heatmap.json"
+    },
+    {
+      "id": "5795525",
+      "round": "12",
+      "kickoff_utc": "2026-11-29T16:30:00Z",
+      "home": "Arsenal",
+      "away": "Manchester City",
       "score": "2 - 2",
-      "file": "data/matches/2026-27/2026-11-28_ipswich-town-aston-villa_5795530.json",
-      "heatmap": "data/matches/2026-27/2026-11-28_ipswich-town-aston-villa_5795530_heatmap.json"
+      "file": "data/matches/2026-27/2026-11-29_arsenal-manchester-city_5795525.json",
+      "heatmap": "data/matches/2026-27/2026-11-29_arsenal-manchester-city_5795525_heatmap.json"
     }
   ]
 }
