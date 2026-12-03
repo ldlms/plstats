@@ -1,0 +1,48 @@
+{
+ "intro": [
+  "L'affiche est Tottenham–Arsenal dimanche à 17h30 : le leader (29 points, 1er aussi d'après ses occasions et meilleure défense en xG concédés, 0,86 par match) va chez le 8e, qui a gagné quatre de ses cinq derniers matchs, tous 2-0. Samedi, Liverpool, invaincu à l'extérieur, va à Chelsea, et Brentford (13 points sur 18 à domicile) reçoit Manchester City, 2e mais sans victoire lors de ses cinq derniers matchs. Leeds–Ipswich est le match le plus déséquilibré selon les occasions (56 % pour Leeds, 22 % pour Ipswich), Newcastle–Sunderland le plus serré (38 % contre 37 %).",
+  "Une tendance : plusieurs classements trompent encore. Manchester United, 19e avec 8 points, en vaudrait 14,3 d'après ses occasions ; Forest (14e) et Sunderland (18e) sont 8e et 10e sur ce critère, alors que Hull (9e) et Newcastle (12e) n'y sont que 16e et 17e. Les chiffres s'arrêtent au 29 novembre, après 12 journées : les matchs joués cette semaine n'y figurent pas."
+ ],
+ "matches": {
+  "5795548": {
+   "headline": "Liverpool, invaincu à l'extérieur, chez un Chelsea qui concède beaucoup",
+   "paragraph": "Liverpool (4e, 22 points) n'a pas perdu à l'extérieur (4 victoires, 2 nuls) et il est 1er en contre-attaques et en ballons récupérés dans le camp adverse. Chelsea (11e, 16 points) a perdu quatre de ses cinq derniers matchs et laisse beaucoup d'occasions : 17e en grosses occasions concédées, 18e en xG concédés sur coups de pied arrêtés, un secteur où Liverpool est 4e. Son atout reste l'efficacité (1er, 22 buts pour 15,8 xG) ; la projection donne 44 % à Liverpool contre 32 %."
+  },
+  "5795545": {
+   "headline": "Bournemouth, cinq victoires de suite, favori d'après les occasions",
+   "paragraph": "Bournemouth (5e, 21 points, 3e d'après ses occasions) est 1er en qualité des tirs et 2e en grosses occasions. Hull (9e, 17 points) n'est que 16e d'après ses occasions : 19e en xG créés, en grosses occasions et en touches dans la surface adverse, avec 33 % de possession en moyenne, mais 2e en xG concédés sur coups de pied arrêtés et 3e en efficacité. Bournemouth est favori d'après les occasions (54 % contre 23 %)."
+  },
+  "5795546": {
+   "headline": "Villa, une seule victoire à domicile, face au dernier",
+   "paragraph": "Aston Villa (13e, 15 points) n'a perdu aucun de ses cinq derniers matchs, mais n'a gagné qu'une fois à domicile (1 victoire, 3 nuls, 2 défaites). Crystal Palace, dernier avec 7 points et cinq défaites de suite, est 20e en xG concédés (2,1 par match), en tirs concédés et en contres subis, mais 4e en grosses occasions, face à une défense de Villa 15e en grosses occasions concédées. Villa est favori d'après les occasions (48 % contre 29 %)."
+  },
+  "5795550": {
+   "headline": "Leeds, invaincu à domicile, contre la plus faible équipe aux occasions",
+   "paragraph": "Leeds (7e, 20 points) n'a pas perdu à domicile (3 victoires, 3 nuls, 3 buts encaissés) ; il est 1er en xG sur coups de pied arrêtés et en buts évités par le gardien, mais 20e en passes menant à un tir. Ipswich (15e, 12 points) est 20e d'après ses occasions, sans victoire lors de ses cinq derniers matchs et 20e en xG sur coups de pied arrêtés ; il sait pourtant revenir au score (5 remontées, 9 points pris après avoir été mené). C'est le match le plus déséquilibré de la journée : Leeds est favori d'après les occasions (56 % contre 22 %)."
+  },
+  "5795551": {
+   "headline": "Manchester United, 19e, vaut mieux que ses points",
+   "paragraph": "Manchester United n'a que 8 points et reste sur deux 0-4, mais il est 5e en xG créés et 1er en passes menant à un tir ; ses faiblesses sont nettes : 20e en qualité des tirs et en grosses occasions concédées, 19e en xG concédés. Coventry (16e, 12 points) a pris 3 points sur 18 à l'extérieur et est 20e en xG créés, en grosses occasions et en touches dans la surface adverse. La projection penche pour United (46 % contre 31 %)."
+  },
+  "5795553": {
+   "headline": "Forest, meilleur que son rang, contre un Brighton battu deux fois de suite",
+   "paragraph": "Forest (14e, 12 points) est 8e d'après ses occasions mais 19e en efficacité ; il est 2e en tirs concédés et en contres subis, et 3e en xG sur coups de pied arrêtés, face à un Brighton 17e en xG concédés sur coups de pied arrêtés. Brighton (3e, 22 points) est 1er en xG créés, en grosses occasions et en intensité du pressing, et n'a jamais perdu de points après avoir mené ; il reste toutefois sur deux défaites. La projection est très ouverte (39 % contre 37 %)."
+  },
+  "5795547": {
+   "headline": "Le fort de Brentford contre un City sans victoire depuis cinq matchs",
+   "paragraph": "Brentford (6e, 20 points) a pris 13 points sur 18 à domicile en n'y encaissant que 3 buts ; il est 2e en efficacité et en xG sur coups de pied arrêtés, un secteur où City n'est que 15e en défense. Manchester City (2e, 23 points, 2e aussi d'après ses occasions) est 1er en touches dans la surface adverse et 2e en passes dans la surface, face à un Brentford 17e en passes concédées dans sa surface, mais il n'a plus gagné depuis cinq matchs (3 défaites, 2 nuls). La projection est serrée (39 % pour City, 37 % pour Brentford)."
+  },
+  "5795549": {
+   "headline": "Everton costaud à domicile, Fulham qui laisse filer ses avances",
+   "paragraph": "Everton (10e, 17 points) a pris 11 points sur 18 à domicile et sait revenir au score (5 remontées, 7 points pris après avoir été mené), malgré un 17e rang en xG créés. Fulham (17e, 11 points) est 12e d'après ses occasions mais a perdu 10 points après avoir mené. Le côté gauche d'Everton (43 % de ses attaques) visera un Fulham souvent attaqué de ce côté (38 %) ; la projection est équilibrée (39 % contre 36 %)."
+  },
+  "5795552": {
+   "headline": "Le match le plus serré : Newcastle devant au classement, Sunderland aux occasions",
+   "paragraph": "Newcastle (12e, 16 points) n'est que 17e d'après ses occasions : 19e en tirs concédés et en xG sur coups de pied arrêtés, 18e en xG créés, mais 2e en buts évités par le gardien. Sunderland (18e, 9 points) est 10e d'après ses occasions, mais 20e en efficacité (8 buts pour 16,5 xG) et sans victoire à l'extérieur (2 nuls, 4 défaites) ; il est 6e en xG sur coups de pied arrêtés, face à un Newcastle 16e en défense sur ce point. La projection ne les sépare presque pas (38 % contre 37 %)."
+  },
+  "5795554": {
+   "headline": "Le leader chez un Tottenham qui gagne 2-0",
+   "paragraph": "Arsenal (1er, 29 points) est 1er en xG concédés, en grosses occasions concédées et en passes dans la surface, mais reste sur deux nuls 2-2. Tottenham (8e, 18 points) a gagné quatre de ses cinq derniers matchs, tous 2-0 ; il garde le ballon (64 % de possession en moyenne), est 2e en intensité du pressing et en xG concédés, mais 18e en qualité des tirs. Les deux défenses dominent : la projection donne 39 % à Arsenal, 34 % à Tottenham et 27 % au nul, le plus haut de la journée."
+  }
+ }
+}
