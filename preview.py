@@ -149,16 +149,23 @@ def utc(s):
 def due_round(season, hours=96):
     now = datetime.now(timezone.utc)
     upcoming = [f for f in load_fixtures(season) if not f["finished"] and not f.get("cancelled") and utc(f["utc"]) > now]
-    if not upcoming:
-        return None
-    rnd = str(min(upcoming, key=lambda f: f["utc"])["round"])
-    first = min(utc(f["utc"]) for f in upcoming if str(f["round"]) == rnd)
-    if first - now > timedelta(hours=hours):
-        return None
-    reg = load_registry(season).get(rnd, {})
-    if reg.get("generated_at") and now - utc(reg["generated_at"]) < timedelta(hours=hours):
-        return None
-    return rnd
+    # Une journée peut encore être en cours (matchs en semaine) quand la suivante approche :
+    # on examine chaque journée à venir, dans l'ordre de son premier match restant.
+    firsts = {}
+    for f in upcoming:
+        r = str(f["round"])
+        t = utc(f["utc"])
+        if r not in firsts or t < firsts[r]:
+            firsts[r] = t
+    registry = load_registry(season)
+    for rnd, first in sorted(firsts.items(), key=lambda kv: kv[1]):
+        if first - now > timedelta(hours=hours):
+            return None
+        reg = registry.get(rnd, {})
+        if reg.get("generated_at") and now - utc(reg["generated_at"]) < timedelta(hours=hours):
+            continue
+        return rnd
+    return None
 
 
 # ------------------------------------------------------------------ page
